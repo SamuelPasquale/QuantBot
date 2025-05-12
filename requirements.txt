@@ -1,0 +1,16 @@
+pandas
+numpy
+scipy
+ta
+yfinance
+polygon-api-client
+alpaca-trade-api
+streamlit
+plotly
+matplotlib
+scikit-learn
+xgboost>=2.0.0
+vaderSentiment
+transformers
+py_vollib
+vectorbt
