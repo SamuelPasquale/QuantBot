@@ -1,0 +1,6 @@
+.venv/
+__pycache__/
+*.pyc
+.env
+trade_log.csv
+last_check.txt
