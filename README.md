@@ -1,9 +1,9 @@
 # QuantBot
 
-An early prototype from May 2025 of an equity trading bot that sizes positions
-from a daily risk budget and sends bracket orders to a paper account. It is
-kept public as a record of my earlier work. It is not a working strategy and
-was never tested for an edge.
+An equity trading bot that I built in May 2025. It calculates option metrics,
+sizes positions from a daily risk budget, sends bracket orders to a paper
+account and shows the order log on a dashboard. This is a prototype of the
+execution and position sizing, and does not include an entry signal.
 
 My current research and software are at
 [samuelpasquale.github.io](https://samuelpasquale.github.io/).
@@ -21,11 +21,11 @@ My current research and software are at
 | `src/fill_monitor.py`, `src/trade_logger.py` | Check for fills and keep a CSV log of orders. |
 | `src/dashboard.py` | Shows the order log on a Streamlit page. |
 
-## What is missing
+## Scope
 
 - No entry signal. The symbol list is fixed, and the entry, stop and target
   prices in `src/main.py` are placeholders.
-- No backtesting. The size multipliers are untested ideas.
+- No backtesting. The size multipliers have not been tested.
 - No live trading. Only paper and sandbox endpoints were used.
 
 ## Running it
