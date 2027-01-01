@@ -7,7 +7,7 @@ prototype covers execution and position sizing, and does not include an entry
 signal.
 
 My current research and software are at
-[samuelpasquale.github.io](https://samuelpasquale.github.io/).
+[sampasquale.com](https://sampasquale.com/).
 
 ## What is here
 
